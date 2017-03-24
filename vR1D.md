@@ -2,3 +2,5 @@
 
 * The bipolar model
 [[https://github.com/WIAS-BERLIN/MPDHub/blob/master/models/vR1D/vR1D-bipolar.png]]
+* The unipolar model 
+[[https://github.com/WIAS-BERLIN/MPDHub/blob/master/models/vR1D/vR1D-unipolar.png]]
